@@ -1,0 +1,7 @@
+// this the fiel called all api function 
+
+
+var a = 20 ;
+var b = 40;
+
+console.log(a+b)
