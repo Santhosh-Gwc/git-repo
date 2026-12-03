@@ -10,3 +10,7 @@ console.log(a+b)
 
 
 var a = 20
+
+
+
+//hi santhosh kumar
