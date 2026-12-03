@@ -7,3 +7,6 @@ var b = 40;
 console.log(a+b)
 
 // hello
+
+
+var a = 20
